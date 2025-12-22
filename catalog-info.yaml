@@ -1,0 +1,22 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: shipping-api
+  description: This is the first attempt at generating a golden path repo/pipeline and service
+  tags:
+    - nodejs
+    - microservice
+    - golden-path
+  annotations:
+    github.com/project-slug: crh225/shipping-api
+    backstage.io/kubernetes-id: shipping-api
+    backstage.io/kubernetes-namespace: group:default/red-dev
+    backstage.io/kubernetes-cluster: shared-dev-cluster
+    argocd/app-name: shipping-api
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/red
+  system: platform
+  providesApis: []
+  consumesApis: []

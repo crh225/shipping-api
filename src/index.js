@@ -37,7 +37,6 @@ app.get('/health', (req, res) => {
   });
 });
 
-// Readiness check endpoint
 app.get('/ready', (req, res) => {
   res.status(200).json({
     status: 'ready',
